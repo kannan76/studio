@@ -1,0 +1,70 @@
+{
+  "rules": [
+    {
+      "type": "h2",
+      "text": "Booking Information"
+    },
+    {
+      "type": "p",
+      "text": "Contact Smile Pic Photography to discuss the occasion, date, location, and coverage you need. A booking is confirmed only after the studio and client agree on the details directly."
+    },
+    {
+      "type": "p",
+      "text": "For weddings, destination shoots, or large events, please get in touch early so availability and travel can be discussed."
+    },
+    {
+      "type": "h2",
+      "text": "Contact"
+    },
+    {
+      "type": "p",
+      "text": "Smile Pic Photography, Ambai Rd, Nearby City Union Bank, Alangulam, Tenkasi - 627851. Call +91 63829 54626 or +91 80567 23261."
+    }
+  ],
+  "terms": [
+    {
+      "type": "h2",
+      "text": "Photography Services"
+    },
+    {
+      "type": "p",
+      "text": "Before confirming a shoot, discuss the service, date, location, pricing, and deliverables with Smile Pic Photography. The studio will confirm the agreed booking details directly with you."
+    },
+    {
+      "type": "p",
+      "text": "The booking form opens WhatsApp with the information you enter so you can review and send your inquiry. Sending an inquiry does not by itself confirm a booking."
+    }
+  ],
+  "privacy": [
+    {
+      "type": "h2",
+      "text": "Information You Share"
+    },
+    {
+      "type": "p",
+      "text": "The booking form creates a WhatsApp message containing the details you enter, such as your name, phone number, event type, date, location, and optional notes. The message is not submitted to this website's server; you can review it and choose whether to send it in WhatsApp."
+    },
+    {
+      "type": "p",
+      "text": "If you contact the studio by phone, WhatsApp, or Instagram, that service handles your communication according to its own privacy terms."
+    },
+    {
+      "type": "h2",
+      "text": "Cookie Preferences"
+    },
+    {
+      "type": "p",
+      "text": "Cookie preferences selected on this website are stored in your browser. You can clear them using your browser settings."
+    }
+  ],
+  "accessibility": [
+    {
+      "type": "h2",
+      "text": "Accessibility"
+    },
+    {
+      "type": "p",
+      "text": "We want this website to be usable by everyone. If you have difficulty accessing information or making a booking, please call +91 63829 54626 or +91 80567 23261 for assistance."
+    }
+  ]
+}

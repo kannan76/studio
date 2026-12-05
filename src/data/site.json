@@ -1,0 +1,125 @@
+{
+  "assets": {
+    "logoSvg": "/smile-pic-logo.svg",
+    "emailSignupBg": "/img/16.jpg",
+    "prizesBacking": "/img/05.jpg",
+    "trophyIcon": "/smile-pic-logo.svg",
+    "negativeFilm": "/img/04.jpg",
+    "photographerDivider": "/img/07.jpg",
+    "footerBg": "/img/02.jpg"
+  },
+  "sponsors": [],
+  "categories": [
+    {
+      "id": "speed",
+      "label": "Wedding Photography",
+      "description": "Natural, thoughtful photographs of your wedding day, from the quiet moments to the celebration.",
+      "sponsorName": "Smile Pic Photography",
+      "sponsorLogoWhite": "/smile-pic-logo.svg",
+      "sponsorLogoDark": "/smile-pic-logo.svg",
+      "images": ["/img/01.jpg", "/img/04.jpg", "/img/06.jpg"]
+    },
+    {
+      "id": "waves",
+      "label": "Events",
+      "description": "Professional coverage for family celebrations, community gatherings, and large events.",
+      "sponsorName": "Smile Pic Photography",
+      "sponsorLogoWhite": "/smile-pic-logo.svg",
+      "sponsorLogoDark": "/smile-pic-logo.svg",
+      "images": ["/img/02.jpg", "/img/07.jpg", "/img/09.jpg"]
+    },
+    {
+      "id": "leisure",
+      "label": "Portraits",
+      "description": "Relaxed portraits that bring out genuine expressions and the character of every person.",
+      "sponsorName": "Smile Pic Photography",
+      "sponsorLogoWhite": "/smile-pic-logo.svg",
+      "sponsorLogoDark": "/smile-pic-logo.svg",
+      "images": ["/img/10.jpg", "/img/12.webp", "/img/18.webp"]
+    },
+    {
+      "id": "people",
+      "label": "Pre-Wedding",
+      "description": "A personal pre-wedding session in a place that feels like you, photographed with care.",
+      "sponsorName": "Smile Pic Photography",
+      "sponsorLogoWhite": "/smile-pic-logo.svg",
+      "sponsorLogoDark": "/smile-pic-logo.svg",
+      "images": ["/img/03.jpg", "/img/16.jpg", "/img/20.webp"]
+    },
+    {
+      "id": "adventure",
+      "label": "Family",
+      "description": "Keep the milestones, connections, and small everyday moments your family will want to remember.",
+      "sponsorName": "Smile Pic Photography",
+      "sponsorLogoWhite": "/smile-pic-logo.svg",
+      "sponsorLogoDark": "/smile-pic-logo.svg",
+      "images": ["/img/14.webp", "/img/17.jpg", "/img/21.webp"]
+    },
+    {
+      "id": "wildcard",
+      "label": "Destination Shoots",
+      "description": "We travel across Tamil Nadu and India for destination weddings and photography assignments.",
+      "sponsorName": "Smile Pic Photography",
+      "sponsorLogoWhite": "/smile-pic-logo.svg",
+      "sponsorLogoDark": "/smile-pic-logo.svg",
+      "images": ["/img/05.jpg", "/img/22.webp", "/img/25.webp"]
+    }
+  ],
+  "dates": [],
+  "judges": [],
+  "marqueeRows": [
+    {
+      "direction": "right",
+      "images": ["/img/01.jpg", "/img/02.jpg", "/img/03.jpg", "/img/04.jpg", "/img/05.jpg"]
+    },
+    {
+      "direction": "left",
+      "images": ["/img/06.jpg", "/img/07.jpg", "/img/08.jpg", "/img/09.jpg", "/img/10.jpg"]
+    },
+    {
+      "direction": "right",
+      "images": ["/img/11.webp", "/img/12.webp", "/img/13.webp", "/img/14.webp", "/img/15.webp"]
+    },
+    {
+      "direction": "left",
+      "images": ["/img/16.jpg", "/img/17.jpg", "/img/18.webp", "/img/19.webp", "/img/20.webp"]
+    },
+    {
+      "direction": "right",
+      "images": ["/img/21.webp", "/img/22.webp", "/img/23.webp", "/img/24.webp", "/img/25.webp"]
+    },
+    {
+      "direction": "left",
+      "images": ["/img/26.webp", "/img/27.webp", "/img/banner.webp", "/img/01.jpg", "/img/08.jpg"]
+    }
+  ],
+  "inspiration": [
+    "/img/01.jpg",
+    "/img/02.jpg",
+    "/img/03.jpg",
+    "/img/04.jpg",
+    "/img/05.jpg",
+    "/img/06.jpg",
+    "/img/07.jpg",
+    "/img/08.jpg",
+    "/img/09.jpg",
+    "/img/10.jpg",
+    "/img/11.webp",
+    "/img/12.webp",
+    "/img/13.webp",
+    "/img/14.webp",
+    "/img/15.webp",
+    "/img/16.jpg",
+    "/img/17.jpg",
+    "/img/18.webp",
+    "/img/19.webp",
+    "/img/20.webp",
+    "/img/21.webp",
+    "/img/22.webp",
+    "/img/23.webp",
+    "/img/24.webp",
+    "/img/25.webp",
+    "/img/26.webp",
+    "/img/27.webp"
+  ]
+}

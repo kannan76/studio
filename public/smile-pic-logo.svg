@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 150" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Smile Pic Photography</title>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+    <path d="M22 51h22l8-12h34l8 12h13v55H22z" />
+    <circle cx="64" cy="78" r="17" />
+    <circle cx="64" cy="78" r="7" />
+    <path d="M91 61h5" />
+  </g>
+  <text x="125" y="83" fill="#fff" font-family="Georgia, 'Times New Roman', serif" font-size="68">Smile Pic</text>
+  <text x="130" y="126" fill="#fff" font-family="Arial, sans-serif" font-size="20" letter-spacing="10">PHOTOGRAPHY</text>
+</svg>

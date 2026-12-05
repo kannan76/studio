@@ -1,0 +1,2882 @@
+[
+  {
+    "slug": "shes-out-west-i",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": true,
+    "title": "She's Out West",
+    "photographer": "Merissa Bradford",
+    "image": "https://ucarecdn.com/05ae5822-55d7-4b47-9704-50c61b71e1b7/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "after-the-rain-9c49f",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": true,
+    "title": "After the rain",
+    "photographer": "Jack Johns",
+    "image": "https://ucarecdn.com/73f7c6b8-481a-4f8c-9d9e-6bf2622226af/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "rainbow-2db8d",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": true,
+    "title": "Rainbow",
+    "photographer": "Keegan Rice",
+    "image": "https://ucarecdn.com/b0b521dc-626c-493e-92a1-96ad7af448e8/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "smoke-break-52490",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": true,
+    "title": "Smoke Break",
+    "photographer": "Andrew Parsons",
+    "image": "https://ucarecdn.com/4eaee730-1006-436a-bb37-264704e7e36a/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "watcher-of-the-night",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": true,
+    "title": "Watcher of the Night",
+    "photographer": "Lucien Redon",
+    "image": "https://ucarecdn.com/a3d515a2-bd52-4271-9616-369b97b8da8e/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "late-for-work---brannon-jackson",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": true,
+    "title": "Late for Work' - Brannon Jackson",
+    "photographer": "Brannon Jackson",
+    "image": "https://ucarecdn.com/1addfc50-4cf3-4106-af0e-8a67eab3ae11/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-vastness-4f6d2",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": true,
+    "title": "The Vastness",
+    "photographer": "Ian Mahathey",
+    "image": "https://ucarecdn.com/ecbacaa3-df4c-49bc-8c85-d070be3c68d7/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "erick-in-ceara",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": true,
+    "title": "Erick in Ceara",
+    "photographer": "Andre Magarao",
+    "image": "https://ucarecdn.com/be43806a-9288-442d-ba51-dd008831c5b7/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "dark-room",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": true,
+    "title": "Dark Room",
+    "photographer": "Daniel Niederkofler",
+    "image": "https://ucarecdn.com/33be047b-c7aa-40e8-954d-4220de5b003a/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "numbness",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": true,
+    "title": "Numbness",
+    "photographer": "Fabian Matter",
+    "image": "https://ucarecdn.com/3cb607aa-c0cd-4a1d-8b29-e275df67827d/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "burn-the-man-68fd5",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": true,
+    "title": "Burn the Man",
+    "photographer": "Stephen Leonardi",
+    "image": "https://ucarecdn.com/300d4181-db1d-434a-aabd-5bdbd258db7e/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "untitled-bar-sz-ranch",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": true,
+    "title": "Untitled, Bar SZ Ranch",
+    "photographer": "Thaddeus James",
+    "image": "https://ucarecdn.com/cc32a083-5aba-4ad9-b621-a85c35cb878b/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "night-lights-in-japan",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": true,
+    "title": "Night Lights in Japan",
+    "photographer": "Paulo Macedo",
+    "image": "https://ucarecdn.com/b547bcc0-cc20-4228-b9c8-30559639d29d/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "silence-a4ac2",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": true,
+    "title": "Silence",
+    "photographer": "Morgan Maassen",
+    "image": "https://ucarecdn.com/008c80dc-dcc1-43b4-87c6-32f02b65ced1/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "unmanned-surf-craft",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": true,
+    "title": "Unmanned Surf Craft",
+    "photographer": "Marc Llewellyn",
+    "image": "https://ucarecdn.com/cbd4b40e-b6ad-428a-9850-12758a9bc779/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "detonation---pipeline-abstract",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": true,
+    "title": "Detonation",
+    "photographer": "Jeron Silva",
+    "image": "https://ucarecdn.com/f5ec8582-fa5b-407f-bd70-e52dd5ed08ec/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "different-kinds-of-peaks",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": true,
+    "title": "Different Kinds of Peaks",
+    "photographer": "Jake Ewe",
+    "image": "https://ucarecdn.com/517ba536-3446-47e6-9b4f-3b8f41d6a373/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-quiet-opposite",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": true,
+    "title": "The quiet opposite",
+    "photographer": "Lilou Valero",
+    "image": "https://ucarecdn.com/6b260768-d7c5-4f04-bc98-1c81565da70e/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "salty-air",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": true,
+    "title": "Salty Air",
+    "photographer": "Ben Thouard",
+    "image": "https://ucarecdn.com/31a3f379-601b-4b9f-8713-7034bf9d34b8/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "bridge-barrels",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": true,
+    "title": "Bridge Barrels",
+    "photographer": "Jack Bober",
+    "image": "https://ucarecdn.com/4e58c827-e0d7-4822-ad64-db3b21159ffd/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "mirror",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": true,
+    "title": "MIRROR",
+    "photographer": "Nick Nairn-Smith",
+    "image": "https://ucarecdn.com/14c05c65-a7bf-4f4b-a373-10856d5ff226/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "sculpted-by-motion-08f25",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": true,
+    "title": "Sculpted by Motion",
+    "photographer": "Jorge Rivera",
+    "image": "https://ucarecdn.com/c0df3b06-4e3d-48a4-96d3-38493bc41b52/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "worst-nightmare-1ea0d",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": true,
+    "title": "Worst Nightmare",
+    "photographer": "Ted Grambeau",
+    "image": "https://ucarecdn.com/ddb01c71-e917-4b5f-a020-d86314705956/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "fast-vastness",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": true,
+    "title": "Fast Vastness",
+    "photographer": "Michiel Annaert",
+    "image": "https://ucarecdn.com/b778b248-4809-44fd-a13d-e610dfd0242a/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "sunday-morning-in-paris",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": true,
+    "title": "Sunday morning in Paris",
+    "photographer": "Angel Fonseca",
+    "image": "https://ucarecdn.com/b2b2c1ac-48fe-454a-9f1b-96f87bb3b738/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-quarry-78763",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": true,
+    "title": "The quarry",
+    "photographer": "Andrea Astarita",
+    "image": "https://ucarecdn.com/bb761fc0-d926-4e2b-a4fa-b5bfeeb0e559/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "sunday-drive",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": true,
+    "title": "Sunday Drive",
+    "photographer": "Andrew Wilding",
+    "image": "https://ucarecdn.com/7d8ab1e9-aa47-4043-b81d-c02c19091c9e/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "ocean-breeze",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": true,
+    "title": "Ocean Breeze",
+    "photographer": "Arcadi De Miguel Sanz",
+    "image": "https://ucarecdn.com/eb10c26d-b805-4e82-ba28-bba0b00788c0/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "cabo-de-buena-esperanza-d27a8",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": true,
+    "title": "Cabo de Buena Esperanza",
+    "photographer": "Diego Marin",
+    "image": "https://ucarecdn.com/882fbbe6-d456-430f-9bbd-33fa8dd69bfb/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "out-in-the-wind-3ce0b",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": true,
+    "title": "Out in the wind",
+    "photographer": "Col Elmore",
+    "image": "https://ucarecdn.com/ef9c48d2-7f5e-46ac-917b-1ab37aa313f8/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "kessel-run",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": true,
+    "title": "Kessel Run",
+    "photographer": "Adam Cosgrove",
+    "image": "https://ucarecdn.com/962c1d1c-d979-4b4e-a7fb-af22d8ad3769/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "grease-and-the-glory",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": true,
+    "title": "Grease and the Glory",
+    "photographer": "Steve Ketner",
+    "image": "https://ucarecdn.com/293daea7-807e-4a92-b76a-c520e7277f18/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "donuts",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": true,
+    "title": "Donuts",
+    "photographer": "Matt Miguel",
+    "image": "https://ucarecdn.com/56326e86-20e4-4a61-aab3-14d1724ea332/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "muse-65ebd",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": true,
+    "title": "MUSE",
+    "photographer": "Jade Capaldi",
+    "image": "https://ucarecdn.com/3bad632f-ec6d-4f7f-bb55-3b4d60c5d8ab/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "dajajngel-4a3eb",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": true,
+    "title": "Dajajngel",
+    "photographer": "Anjar Nassereddine",
+    "image": "https://ucarecdn.com/feab8f91-918a-4301-9881-1103b18c668e/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "baby-blue",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": true,
+    "title": "Baby blue",
+    "photographer": "Colton Jones",
+    "image": "https://ucarecdn.com/4fceb8b7-13ad-4c5b-9566-4909db062e19/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "catch-of-the-day-3b9dd",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": true,
+    "title": "Catch of the Day",
+    "photographer": "Michael Rupp",
+    "image": "https://ucarecdn.com/a7836c90-39a0-4d13-88c0-9f1d67fe3000/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-golden-hour-passage",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": true,
+    "title": "The Golden Hour Passage",
+    "photographer": "Carlos Farrera Garriga",
+    "image": "https://ucarecdn.com/91bfd1b9-e101-468a-8a80-bd539b16a886/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "ray-luzier",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": true,
+    "title": "Ray Luzier",
+    "photographer": "Strati Hovartos",
+    "image": "https://ucarecdn.com/41a62d92-14bd-43f1-9c3c-c08c394d37c1/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "dreams-are-essentially-in-silent",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": true,
+    "title": "Dreams are essentially in silent",
+    "photographer": "Diego Marin",
+    "image": "https://ucarecdn.com/295c2ad8-c31c-4a57-a506-2f84591697b1/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-honeymooner-from-ipanema-7d1c6",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": true,
+    "title": "The Honeymooner from Ipanema",
+    "photographer": "Clark Waldon",
+    "image": "https://ucarecdn.com/f58ea589-0eff-481e-868b-0977873d89ed/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "this-isnt-flying-this-is-falling-with-style",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": true,
+    "title": "This isn't Flying, This is Falling, with Style",
+    "photographer": "Logan Hudson",
+    "image": "https://ucarecdn.com/465ac5d1-5145-44e2-a3ce-65633298903c/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "sip-of-summer-47381",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": true,
+    "title": "SIP OF SUMMER",
+    "photographer": "Valentin Groell",
+    "image": "https://ucarecdn.com/60128fd1-93b6-4d50-b485-4a350c94433f/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "malibu-cumulus",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": true,
+    "title": "Malibu Cumulus",
+    "photographer": "Jack Johns",
+    "image": "https://ucarecdn.com/43d500db-2fda-4a1f-a59a-e3ceb261fc78/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "unfurled",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": true,
+    "title": "Unfurled",
+    "photographer": "Tom Pearsall",
+    "image": "https://ucarecdn.com/212be834-107a-4711-bdc0-4447c5a34810/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "days-of-summer",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": true,
+    "title": "Days of Summer",
+    "photographer": "Thaddeus James",
+    "image": "https://ucarecdn.com/2ccb4e69-a89d-44d8-9ee9-e06b7fdc865d/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "above-the-clouds",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": true,
+    "title": "Above The Clouds",
+    "photographer": "Erik Poppen-Chambers",
+    "image": "https://ucarecdn.com/86f0920a-d50f-4158-8406-39c265bcea00/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "chilled-like-literally-60a70",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": true,
+    "title": "chilled, like literally",
+    "photographer": "Benj Story",
+    "image": "https://ucarecdn.com/ad8607db-59ca-4a32-9638-6d91a271d8c3/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-analog-jump",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": true,
+    "title": "the analog jump",
+    "photographer": "Kiki Minkova",
+    "image": "https://ucarecdn.com/e467832b-4864-4e87-9316-2cfb3245c0f9/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "iron-bed",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": true,
+    "title": "Iron Bed",
+    "photographer": "Carlos Farrera Garriga",
+    "image": "https://ucarecdn.com/a376fd2d-81bf-4ef5-8dc9-45de4235a147/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "laying-out",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": true,
+    "title": "Laying Out",
+    "photographer": "Stefanos Glynatsis",
+    "image": "https://ucarecdn.com/18fffa6e-610e-4606-902a-1a7d10d7bbba/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "bluehour-adventure-52625",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": true,
+    "title": "Blue Hour",
+    "photographer": "Steph Peyriguer",
+    "image": "https://ucarecdn.com/67401bef-b7cf-4532-b12b-b0cfaa477089/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-rescue-9f607",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": true,
+    "title": "The Rescue",
+    "photographer": "Henning Lueke",
+    "image": "https://ucarecdn.com/e12a3b04-46ea-480d-b7ab-99108eaab0cc/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "one-of-those-days",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": true,
+    "title": "One of those days",
+    "photographer": "Michiel Annaert",
+    "image": "https://ucarecdn.com/1ac7ed19-e1d0-4f35-ad8a-757d9893a224/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "into-the-white",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": true,
+    "title": "Into the white",
+    "photographer": "Maximilian Draeger",
+    "image": "https://ucarecdn.com/94c7b1d2-51bf-4d37-98f1-d0920c010a42/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "shadow-spine",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": true,
+    "title": "Shadow Spine",
+    "photographer": "Christoph Johann",
+    "image": "https://ucarecdn.com/14155342-9023-4990-ae53-25b87267e278/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "turning-point-eb116",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": true,
+    "title": "Turning point",
+    "photographer": "Omer Shabtay",
+    "image": "https://ucarecdn.com/2b53c189-ea70-4450-8dc9-44254dc4af0e/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "bajasur",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": true,
+    "title": "BajaSur",
+    "photographer": "Jose Rojas",
+    "image": "https://ucarecdn.com/b7f9698b-5070-42a5-9d5f-38cabb7f621c/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-dune",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": true,
+    "title": "The Dune",
+    "photographer": "Jb Liautard",
+    "image": "https://ucarecdn.com/644c13f5-ba3e-4b37-96a4-1f01049f270b/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "levis-ccfdc",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": true,
+    "title": "Levis",
+    "photographer": "Alexis Peterson",
+    "image": "https://ucarecdn.com/624f94d5-a569-4440-9ec0-47ee14514844/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "west-coast",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "WEST COAST",
+    "photographer": "Jack Johns",
+    "image": "https://ucarecdn.com/445cdd4c-a411-4aab-b2a6-de147ca508fb/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "no-8",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "No.8",
+    "photographer": "Jack Johns",
+    "image": "https://ucarecdn.com/b6d0675d-5f58-44e8-bfbe-4b1727b83d57/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "left-alone",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Left Alone",
+    "photographer": "Jack Johns",
+    "image": "https://ucarecdn.com/9fd2bdc5-47a5-44de-9d79-8b7abee35298/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "mentawai-morning",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Mentawai Morning",
+    "photographer": "Jack Johns",
+    "image": "https://ucarecdn.com/32f1ff64-4360-4ebe-9524-9eb4372f369f/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "remote-fiji",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Remote Fiji",
+    "photographer": "Jack Johns",
+    "image": "https://ucarecdn.com/1049fb83-d393-49d2-9442-80ed78d81a91/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "indian-ocean-order",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Indian Ocean Order",
+    "photographer": "Jack Johns",
+    "image": "https://ucarecdn.com/37717290-904c-4c3d-b035-858e875f8168/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "west-african-sandbanks",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "West African sandbanks",
+    "photographer": "Jack Johns",
+    "image": "https://ucarecdn.com/593394c9-c111-4eb5-88de-6132e1720737/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "below-the-surface",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Below the surface",
+    "photographer": "Jack Johns",
+    "image": "https://ucarecdn.com/ae639d1a-48da-4f6b-a336-bbc830c32603/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "emerge-from-nowhere",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Emerge from nowhere",
+    "photographer": "Ga\u00ebtan Charlin",
+    "image": "https://ucarecdn.com/357f9a75-618b-4164-99ad-0428723273cf/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "chasin-cows",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Chasin Cows",
+    "photographer": "Sarah Peplow",
+    "image": "https://ucarecdn.com/9157a5d8-aa84-44d9-a830-65464a503cbc/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "dolomite-cows",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "dolomite cows",
+    "photographer": "Pat Halas",
+    "image": "https://ucarecdn.com/8686a766-ba8b-4d21-abb3-13a128d41d5d/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "shore-sorbet",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Shore Sorbet",
+    "photographer": "Clark Waldon",
+    "image": "https://ucarecdn.com/57d28379-547e-4aae-83ac-c3b53971357c/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "coast-wagon",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "coast wagon",
+    "photographer": "Pat Halas",
+    "image": "https://ucarecdn.com/d8fc038f-1402-448c-a272-102266002899/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "subway",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Subway",
+    "photographer": "Nicole Durazo",
+    "image": "https://ucarecdn.com/fdb06175-680f-49f1-8008-da79dbe1362e/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "lounge",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Lounge",
+    "photographer": "Lindsey Casale",
+    "image": "https://ucarecdn.com/3952e950-093f-4dc1-af82-87c0dc00fa8e/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "whispers-of-wind",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Whispers of Wind",
+    "photographer": "Erik Ulvdell",
+    "image": "https://ucarecdn.com/52db317a-2830-40a5-b898-0405c27751b2/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "moony-falls-havasupai",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Moony Falls  Havasupai",
+    "photographer": "Stephen Leonardi",
+    "image": "https://ucarecdn.com/b8a91209-27c9-48c9-a6d2-9ad4d77ac0d7/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "artificial-skin",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Artificial Skin",
+    "photographer": "Mariia Yermakova",
+    "image": "https://ucarecdn.com/21a5066c-e316-4827-8fae-198bc2dee520/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "two-franc-espresso-million-dollar-view",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Two Franc Espresso, Million Dollar View",
+    "photographer": "Erik Poppen-Chambers",
+    "image": "https://ucarecdn.com/42d168b0-4f92-4362-b855-cbedb5112d7e/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "take-a-dip",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Take a dip",
+    "photographer": "Colton Jones",
+    "image": "https://ucarecdn.com/5bb96347-ecea-4a8d-b281-a781d6de6d09/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "da-adolfo",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Da Adolfo",
+    "photographer": "Colton Jones",
+    "image": "https://ucarecdn.com/2cc7ee5c-4934-4e7b-b668-e318f5a01464/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "end-of-summer-apocalypse",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "End of Summer Apocalypse",
+    "photographer": "Monica Conesa",
+    "image": "https://ucarecdn.com/b5a6ae57-f25b-47ae-b56e-76e31967b3da/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "slowed",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "SLOWED",
+    "photographer": "Steph PEYRIGUER",
+    "image": "https://ucarecdn.com/01e2b8f0-a3b6-4423-b312-e725c4160216/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "swimming-pool-monaco",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Swimming Pool Monaco",
+    "photographer": "George Foote",
+    "image": "https://ucarecdn.com/062c51cf-bb6b-4dce-9340-d93d2f9df3fb/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "blue-energy",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Blue Energy",
+    "photographer": "STEPH PEYRIGUER",
+    "image": "https://ucarecdn.com/8e470f32-2be1-4716-9d72-2ee252ab20ba/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "salt-shadows",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Salt & Shadows",
+    "photographer": "Brian Anderson",
+    "image": "https://ucarecdn.com/e1b41864-9b0e-4603-8f58-98cb29b494f9/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "he-who-seeks-the-light",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "He Who Seeks The Light",
+    "photographer": "Berto Centofante",
+    "image": "https://ucarecdn.com/36b6ea8c-7fac-4732-8320-bff7743ac679/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "flat-6",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Flat-6",
+    "photographer": "Michael Cullen",
+    "image": "https://ucarecdn.com/4a575751-b929-4fbd-98ba-f562f1297494/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "code-red",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "code red",
+    "photographer": "Morgan Maassen",
+    "image": "https://ucarecdn.com/563712d0-53d6-4628-827e-b4b7ff48f848/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "lust",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Lust",
+    "photographer": "Jean-Fran\u00e7ois Muguet",
+    "image": "https://ucarecdn.com/861dce61-1558-4455-aa09-3cfaf9aff0d4/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "sand",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Sand",
+    "photographer": "wade whitington",
+    "image": "https://ucarecdn.com/d39cb7bd-baca-423c-8339-70aca918da81/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "pier-view",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Pier View",
+    "photographer": "Reaney Brungo",
+    "image": "https://ucarecdn.com/017ee0b8-af92-4965-8b60-919727874392/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "shipsterns",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Shipsterns",
+    "photographer": "Ted Grambeau",
+    "image": "https://ucarecdn.com/9510ffea-e6ba-4aa2-aa8f-cc7afaa6f62c/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "boats-of-capri-aabd9",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Boats of Capri",
+    "photographer": "George Coppock",
+    "image": "https://ucarecdn.com/475bbcec-cb61-40ba-a96e-6a11f7370fe1/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "perfection-a3c2e",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Perfection",
+    "photographer": "Ted Grambeau",
+    "image": "https://ucarecdn.com/2ef1dadc-50d6-45d8-bd45-c0df37e2712f/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "cloud-break-7ce26",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Cloud Break",
+    "photographer": "Ted Grambeau",
+    "image": "https://ucarecdn.com/34a92dca-913f-446d-acc4-7c922423b67f/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "cyclops-3af7e",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Cyclops",
+    "photographer": "Ted Grambeau",
+    "image": "https://ucarecdn.com/86371869-e0ef-4624-ae9d-e59b58ae744a/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "fire-ice-b049d",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Fire & Ice",
+    "photographer": "Ben Dundas-Gray",
+    "image": "https://ucarecdn.com/d03a9c25-e693-4679-924b-4c143a25ba0b/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "breakfast-views",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Breakfast Views",
+    "photographer": "Andrew Wilding",
+    "image": "https://ucarecdn.com/4e6d7b20-d11c-4d16-9e5f-9cf078c07efc/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "il-dolce-far-niente",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Il Dolce far Niente",
+    "photographer": "Christina Bedetta Willett",
+    "image": "https://ucarecdn.com/d664b421-b752-4f7b-9f41-2060679e863f/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "no-diving",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "No Diving!",
+    "photographer": "Andy Barrow",
+    "image": "https://ucarecdn.com/dc1ac48b-e599-4aa9-b1ac-49afe8abaefa/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "a-flame-in-the-night",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "A flame in the night",
+    "photographer": "Riley Gershowitz",
+    "image": "https://ucarecdn.com/ec1f04d8-321d-4579-9293-83d0d03b5b51/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "tropic-yellow",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Tropic Yellow",
+    "photographer": "Lindsey Casale",
+    "image": "https://ucarecdn.com/f86db0af-d04b-4bba-a3a8-7d56813b968c/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "surf-sprockets",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "surf sprockets",
+    "photographer": "Errys Frondarina",
+    "image": "https://ucarecdn.com/bb9b55c2-6322-4b6a-9e1e-9fe78e0cc0c9/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "upbringing",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Upbringing",
+    "photographer": "MICHELLE CARMONA",
+    "image": "https://ucarecdn.com/68ed600a-872f-4ad3-97b4-8d46c888b3e5/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "gaze",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Gaze",
+    "photographer": "MICHELLE CARMONA",
+    "image": "https://ucarecdn.com/b2cc9922-a82b-496c-b73d-d92938a94004/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "fuegz",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Fuegz",
+    "photographer": "Adam Stanzak",
+    "image": "https://ucarecdn.com/1d7782b4-f591-4eed-ba02-10cc477fbeb3/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "tangerine-welcome",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Tangerine Welcome",
+    "photographer": "Adam Stanzak",
+    "image": "https://ucarecdn.com/ed35318b-1faa-45c8-950e-83690dd8bd4b/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "above-it-all",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Above it all",
+    "photographer": "Benj Story",
+    "image": "https://ucarecdn.com/14da5507-fe1b-4991-90a7-ce78a627e900/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "off-piste",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Off piste",
+    "photographer": "BenJ Story",
+    "image": "https://ucarecdn.com/46d5f53c-b384-4791-a360-67c51b4388b9/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "instinct",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Instinct",
+    "photographer": "Mariia Yermakova",
+    "image": "https://ucarecdn.com/b9708ca1-46fc-4c12-9381-992d42bb15bf/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "night-at-the-feild",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Night at the Feild",
+    "photographer": "Kaleb Lasseter",
+    "image": "https://ucarecdn.com/02bc35c6-e495-4e81-bf3f-a1d93fa7bbd0/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "untitled-collective-presence",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Untitled (Collective Presence)",
+    "photographer": "Mariia Yermakova",
+    "image": "https://ucarecdn.com/8f0170af-d869-4867-a46d-01f0c76a5488/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "brian-bent-and-his-kookbox",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Brian Bent and his Kookbox",
+    "photographer": "Titus Haug",
+    "image": "https://ucarecdn.com/6452ac49-5af2-479d-93ab-e933e6aeaf65/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "shoulder-vision",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Shoulder Vision",
+    "photographer": "Titus Haug",
+    "image": "https://ucarecdn.com/1a53c2fe-7334-4ad8-832c-6072ab0d36b7/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-soul-arch",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "The Soul Arch",
+    "photographer": "Titus Haug",
+    "image": "https://ucarecdn.com/944dbd74-f9b5-44ee-972f-9f2fd72327ab/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "seahorseshoes",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Seahorseshoes",
+    "photographer": "Gabriel Madie",
+    "image": "https://ucarecdn.com/e52df1ee-52b4-4860-9eaf-c4802ee4fd5e/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "italian-dream",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Italian dream",
+    "photographer": "Dean Dadon",
+    "image": "https://ucarecdn.com/97f73b85-32a1-4c72-ba72-1e61c3c3385b/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "dv",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "DV",
+    "photographer": "Stephen Leonardi",
+    "image": "https://ucarecdn.com/de11c395-0d4c-4712-a76a-494bf2d5de43/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "mikey-february",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Mikey February",
+    "photographer": "Katey Shearer",
+    "image": "https://ucarecdn.com/bb64c5aa-520a-4ec3-841a-1824d338dfcf/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "shyama-buttonshaw",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Shyama Buttonshaw",
+    "photographer": "Katey Shearer",
+    "image": "https://ucarecdn.com/a962a443-0949-4a67-b26d-fde639feabc3/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "yin-and-yang",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Yin and Yang",
+    "photographer": "Andrew Rams",
+    "image": "https://ucarecdn.com/3872e739-f5f4-49ae-bb85-8d9d15188005/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "everywhere",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "everywhere",
+    "photographer": "wade whitington",
+    "image": "https://ucarecdn.com/1d815302-fad8-47d6-b122-ac3005f6b525/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "boat-ramp",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Boat ramp",
+    "photographer": "wade whitington",
+    "image": "https://ucarecdn.com/e89667a0-935d-4c75-a5cf-7765142f5375/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "sneaking-out",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Sneaking Out",
+    "photographer": "Dino Jagger III",
+    "image": "https://ucarecdn.com/6b2805a2-14f2-4248-a42f-7d2c7f135fcf/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "hasdez-twazi",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Hasdez' twazi",
+    "photographer": "Dino Jagger III",
+    "image": "https://ucarecdn.com/7b508078-3dfe-4826-8ff3-24bba5b9abda/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "vague",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "VAGUE",
+    "photographer": "Valentin GROELL",
+    "image": "https://ucarecdn.com/06f094ac-e91a-46f6-a175-ccf153123dd3/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "grace-beauty",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Grace & Beauty",
+    "photographer": "Debra Hatchett",
+    "image": "https://ucarecdn.com/4dc93739-a772-4629-9d81-eca005d7c731/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "hero-below-zero",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Hero Below Zero",
+    "photographer": "Marcial Gamma",
+    "image": "https://ucarecdn.com/bb33f26c-a56c-4116-8c14-eb84a102db4a/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "night-track",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "NIGHT TRACK",
+    "photographer": "Valentin GROELL",
+    "image": "https://ucarecdn.com/227f13c2-e906-4a7b-bab4-a0353e6932a4/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "hippie-sunday",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "HIPPIE SUNDAY",
+    "photographer": "Valentin GROELL",
+    "image": "https://ucarecdn.com/273a7474-c514-44db-8c28-c3b17fe40c5d/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "negresco",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "NEGRESCO",
+    "photographer": "Valentin GROELL",
+    "image": "https://ucarecdn.com/8ba42031-da7d-48f0-a7fd-cb59970d7153/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "plein-sud",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "PLEIN SUD",
+    "photographer": "Valentin GROELL",
+    "image": "https://ucarecdn.com/fb80b004-1349-4a31-a4d1-ccb5d349e97d/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "lucid-dreams",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Lucid Dreams",
+    "photographer": "Erik Ulvdell",
+    "image": "https://ucarecdn.com/f6ab8153-db8b-468a-a3a8-64c96d9877b8/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "queens-move",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "QUEEN'S MOVE",
+    "photographer": "Valentin GROELL",
+    "image": "https://ucarecdn.com/db66f936-033a-45a6-930f-c75b3eef39d8/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "yellow-competition",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Yellow competition",
+    "photographer": "Marcial Gamma",
+    "image": "https://ucarecdn.com/193ce659-9875-418f-9123-49685901306e/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "guilty",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Guilty?",
+    "photographer": "Marcial Gamma",
+    "image": "https://ucarecdn.com/16ca4731-6c0c-4c0e-b4bd-819f5946d9d7/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "desert-crosser",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Desert Crosser",
+    "photographer": "George Coppock",
+    "image": "https://ucarecdn.com/e7661d38-6086-4de1-a971-4bdd4b9a8c6a/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "on-the-way-to-branding",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "On The Way to Branding",
+    "photographer": "Ian Mahathey",
+    "image": "https://ucarecdn.com/43538c52-3772-4c0a-8a84-f7fadecede60/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "timmy-johnson---ollie",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Timmy Johnson - Ollie",
+    "photographer": "Mason Miller",
+    "image": "https://ucarecdn.com/4a059222-262a-4b80-8053-22234738838a/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "women-in-suits",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Women In Suits",
+    "photographer": "Ella Brooke Brooke Withrow",
+    "image": "https://ucarecdn.com/ef0357e8-6ed6-45c1-9a9d-c56ef944c289/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "no-title-needed",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "No title needed",
+    "photographer": "Austin Denny",
+    "image": "https://ucarecdn.com/12b114fb-4bca-4ae3-829d-afd17889010a/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "alps-lines-of-ascent-i",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Alps: Lines of Ascent I",
+    "photographer": "Mango Chin",
+    "image": "https://ucarecdn.com/37d97232-a2dd-46c7-aa02-12d3a7c6d6ea/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "sleeping-beauty",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Sleeping Beauty",
+    "photographer": "Daria Troitskaia",
+    "image": "https://ucarecdn.com/4f13446c-7508-4a04-94ff-21a4d86db523/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "flow-state",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Flow State",
+    "photographer": "Pedro Henrique Tulio",
+    "image": "https://ucarecdn.com/6766a8dd-fc4e-4c2b-ad0e-95e3d30c21e2/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "a-golden-nugget",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "A Golden Nugget",
+    "photographer": "Tim Torchia",
+    "image": "https://ucarecdn.com/67dcb494-2a45-4611-8ee4-fe0cd1883607/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "finesse",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Finesse",
+    "photographer": "Andrew Wilding",
+    "image": "https://ucarecdn.com/1b61ce38-cc12-4a0d-801d-f31881d6de61/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "ascent-7e72e",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Ascent",
+    "photographer": "Andrew Wilding",
+    "image": "https://ucarecdn.com/6f3cf5f0-579e-4762-be25-202f9edc0dee/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "dreamer",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "DREAMER",
+    "photographer": "Elliot Smith-Hastie",
+    "image": "https://ucarecdn.com/db674f8a-3e7d-4948-89c2-39782bf39f2f/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "anchored-in-blue",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Anchored In Blue",
+    "photographer": "Erik Ulvdell",
+    "image": "https://ucarecdn.com/0633688f-c591-4f3b-b79f-0c2d79869488/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "edge-of-the-ocean",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Edge of the Ocean",
+    "photographer": "Elsa Nagle",
+    "image": "https://ucarecdn.com/7c988863-f72c-4dd6-8eca-79925ecf3d49/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "livin-on-the-ledge",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Livin' on the Ledge",
+    "photographer": "Clark Waldon",
+    "image": "https://ucarecdn.com/ef6f5c9c-b5ec-4577-886d-bf6a40a26ee6/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-shot",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "THE SHOT",
+    "photographer": "Jade Capaldi",
+    "image": "https://ucarecdn.com/2a14cb26-8e3b-4456-9c4b-7b6e0b746c20/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "at-the-edge",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "At the Edge",
+    "photographer": "RISHITHIRTH BENNABHAKTULA",
+    "image": "https://ucarecdn.com/ffa0fe8a-98bc-47c1-b4ef-25f77f336eec/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "humans-for-scale",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Humans for Scale",
+    "photographer": "RISHITHIRTH BENNABHAKTULA",
+    "image": "https://ucarecdn.com/661cbf21-46a3-48c9-b20b-aa52fcc49a8c/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "full-throttle",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Full Throttle",
+    "photographer": "Nate Stoecklein",
+    "image": "https://ucarecdn.com/756a12f8-3c06-4dca-97d1-4df396ab40ab/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "stillness",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Stillness",
+    "photographer": "RISHITHIRTH BENNABHAKTULA",
+    "image": "https://ucarecdn.com/69ae8af5-1f3b-43cb-8d40-7ef9d2f8c4c1/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "quicksilver",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "QuickSilver",
+    "photographer": "Andrew Leggett",
+    "image": "https://ucarecdn.com/2c7e50b6-906e-49a9-bebd-2e076655f542/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "social-distance",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Social distance",
+    "photographer": "Mate Steindl",
+    "image": "https://ucarecdn.com/7bad0c17-0f2c-4ff9-ae93-cac6c5631e6d/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "meditative-waves",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Meditative waves",
+    "photographer": "Mate Steindl",
+    "image": "https://ucarecdn.com/d77ae3c7-dbcb-4cbf-b2f2-d273e4cf3d45/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "just-leafs",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Just leafs",
+    "photographer": "Mate Steindl",
+    "image": "https://ucarecdn.com/0b3bfadd-bb41-4581-983e-7b0b47ae782f/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "starting-gate",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Starting Gate",
+    "photographer": "Andrew Leggett",
+    "image": "https://ucarecdn.com/1e20f037-0c4b-43a3-a7e6-bdd39ca72e56/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "ufo",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "UFO",
+    "photographer": "Mate Steindl",
+    "image": "https://ucarecdn.com/9085f854-23c0-44ee-8ec0-7201132942b5/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "summer-madness",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Summer Madness.",
+    "photographer": "Ain Raadik",
+    "image": "https://ucarecdn.com/4e655145-38b4-453d-b769-f247347045e6/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "a-childhood-surrounded-by-the-ocean",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "A Childhood Surrounded by the Ocean",
+    "photographer": "RAY MA",
+    "image": "https://ucarecdn.com/9479eec4-fe77-4f45-87d1-fbf1e6d96965/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "four-arrows",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Four arrows",
+    "photographer": "Leta Taylor",
+    "image": "https://ucarecdn.com/071ad1f4-17e6-4552-a89a-995759afae19/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "one-passion",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "One passion",
+    "photographer": "Leta Taylor",
+    "image": "https://ucarecdn.com/7f0c6838-5efc-4f08-9b86-3b5a7fad1330/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "turbo-mule",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Turbo Mule",
+    "photographer": "Leta Taylor",
+    "image": "https://ucarecdn.com/5acbcda8-9088-4b99-b597-f0bbb8b7e0d1/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "ballin-over-the-ocean",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Ballin' over the ocean",
+    "photographer": "Mate Steindl",
+    "image": "https://ucarecdn.com/da5e187c-d77e-49ca-952b-784a8296876d/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "bidart",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Bidart",
+    "photographer": "Jean-Fran\u00e7ois Muguet",
+    "image": "https://ucarecdn.com/56b7f94f-2dfe-4b2f-a621-267d8e9218f7/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "downtown-view",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Downtown view",
+    "photographer": "Mate Steindl",
+    "image": "https://ucarecdn.com/bd2e19c8-f96c-4fef-b453-7c270c210593/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "iceland",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Iceland",
+    "photographer": "Mate Steindl",
+    "image": "https://ucarecdn.com/4e249db7-6950-43bd-b8a9-e5d79ec62bd7/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "arriving",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Arriving",
+    "photographer": "Mate Steindl",
+    "image": "https://ucarecdn.com/5a5a8927-650f-418a-a9d9-fdbc5918ca85/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "low-n-slow",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Low N' Slow",
+    "photographer": "Andrew Zambrano",
+    "image": "https://ucarecdn.com/c74bdc03-b9e7-4053-81b0-5796c2384636/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "grecian-dipping-pool",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Grecian Dipping Pool",
+    "photographer": "Hunter Holder",
+    "image": "https://ucarecdn.com/24fd8c2b-10a0-40fb-b9b7-b04f0d2e6cad/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "no-risk-no-rari",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "No risk no rari",
+    "photographer": "Mate Steindl",
+    "image": "https://ucarecdn.com/ed009cf5-3446-4151-8822-dacb8e557af8/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "night-rider",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Night Rider",
+    "photographer": "Mel Barbour",
+    "image": "https://ucarecdn.com/d3221073-7ed1-48be-9786-4af7e40104d9/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "before-storm",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Before Storm",
+    "photographer": "Thomas Bobin",
+    "image": "https://ucarecdn.com/89755f37-2ff2-42ea-85da-8ce0f841d53d/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "two-brothers",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Two Brothers",
+    "photographer": "Hunter Holder",
+    "image": "https://ucarecdn.com/3b7342f9-e4a7-42dd-aa10-40cb3076d349/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "between-seasons",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Between Seasons",
+    "photographer": "Bryan Ellison",
+    "image": "https://ucarecdn.com/f4ac4973-3485-4fb9-9718-de6526f403c4/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "somewhere-in-the-backroads",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Somewhere In the Backroads",
+    "photographer": "Alex Kittoe",
+    "image": "https://ucarecdn.com/856ac8ae-1476-41aa-9d0c-016b45f2f303/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "hold-on-1",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Hold On 1",
+    "photographer": "Bryan Ellison",
+    "image": "https://ucarecdn.com/59ada413-1ed6-4fc6-b338-88290e7a54bc/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "a-sandy-blank-page",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "A Sandy blank page",
+    "photographer": "Gabriel Madie",
+    "image": "https://ucarecdn.com/d0897da0-f24c-4f92-8ab2-1619794d789d/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "shadow-rider",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Shadow Rider",
+    "photographer": "Ga\u00ebtan Charlin",
+    "image": "https://ucarecdn.com/e2b3892f-e17d-4ce5-bfbe-afa2c9cb4329/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "christian-backside-flip-new-orleans-2018",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Christian, backside flip, New Orleans 2018",
+    "photographer": "Zach Brien",
+    "image": "https://ucarecdn.com/c183f2f9-f701-4d60-abb0-38823a2129fb/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-wave",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "The Wave",
+    "photographer": "Stephen Leonardi",
+    "image": "https://ucarecdn.com/015ae805-f461-45b4-aa24-4e2e5933a4f5/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "dream-on-dreamer",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Dream on Dreamer",
+    "photographer": "Ain Raadik",
+    "image": "https://ucarecdn.com/943fcb33-1a5e-4292-abb8-3b08ae430eb4/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "skate-stories-california",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Skate Stories, California.",
+    "photographer": "Ain Raadik",
+    "image": "https://ucarecdn.com/744ecad3-62f6-4ea1-b50c-3c7010712a57/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "road-trip",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Road Trip",
+    "photographer": "Ain Raadik",
+    "image": "https://ucarecdn.com/6f4032e4-b1fa-4f8d-b332-21da67342548/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "la-days",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "LA days.",
+    "photographer": "Ain Raadik",
+    "image": "https://ucarecdn.com/4ae12948-27b8-4ed4-bf80-5799ccfc4b40/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "climbing-silence",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Climbing Silence",
+    "photographer": "Alexis Peterson",
+    "image": "https://ucarecdn.com/71a90195-5865-438d-b98f-fd0019d4bd4e/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-crow",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "The Crow",
+    "photographer": "Alexis Peterson",
+    "image": "https://ucarecdn.com/7bd878af-04ef-4c1f-a71b-821147744582/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "carrera-panamericana-2024-gt2rs",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Carrera Panamericana 2024 GT2RS",
+    "photographer": "Karl Ruckgaber",
+    "image": "https://ucarecdn.com/f9c33225-2bef-4a78-afd2-36eb65b7c411/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "birds-eye-view",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Bird\u2019s eye view",
+    "photographer": "Tracy Bonthala-Siegel",
+    "image": "https://ucarecdn.com/9b990638-23a1-49c9-b559-89b3017609b6/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "sculpted-by-motion",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Sculpted by Motion",
+    "photographer": "Jorge Rivera",
+    "image": "https://ucarecdn.com/c0df3b06-4e3d-48a4-96d3-38493bc41b52/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "lets-not-play-tennis",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Lets not play tennis",
+    "photographer": "George Chesterton",
+    "image": "https://ucarecdn.com/f08d8073-8e63-481b-8f6d-ff8f76874f45/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "living-legend",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Living Legend",
+    "photographer": "Tyler Weyman",
+    "image": "https://ucarecdn.com/4dd331d6-58c5-4541-bbe4-03af9aef72e2/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "passage",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "\"Passage\"",
+    "photographer": "Dillon James",
+    "image": "https://ucarecdn.com/3f29b348-7a21-433e-9557-0f9c146cd635/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "dream-room",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Dream Room",
+    "photographer": "Hunter Stoneman-Boyle",
+    "image": "https://ucarecdn.com/0ae45c7f-0adb-41e2-a53c-924d81473528/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "re-ride",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Re-Ride",
+    "photographer": "Oscar Beauchamp",
+    "image": "https://ucarecdn.com/fd7cb8c3-3aba-49ae-ace4-012e66e75f3a/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-keepers-of-ausangate",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "The keepers of Ausangate",
+    "photographer": "Katherine Scott",
+    "image": "https://ucarecdn.com/171f8f29-d25b-4195-ae24-e88d2570ab6e/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "ed-sheeran-royal-albert-hall---19-11-23",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Ed Sheeran, Royal Albert Hall -  19/11/23",
+    "photographer": "David Gourlay",
+    "image": "https://ucarecdn.com/e5934c73-bf7b-4919-87d4-b9dd4161b304/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "waiting-for-the-storm",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "\"Waiting for the Storm\"",
+    "photographer": "Dillon James",
+    "image": "https://ucarecdn.com/da1bb2f0-877f-43cd-bcb5-7ae377e1a52e/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "cowboy-strong",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Cowboy Strong",
+    "photographer": "DAVID TAFFET",
+    "image": "https://ucarecdn.com/14c6169e-3d54-40d5-bc79-a32b6a9be075/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "full-gallop",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "\"Full Gallop\"",
+    "photographer": "Dillon James",
+    "image": "https://ucarecdn.com/6ba09d81-1a23-4543-a58e-61f147a1eda8/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "glimpse-of-the-wind-god",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Glimpse of the Wind God",
+    "photographer": "Leonardo Padilla",
+    "image": "https://ucarecdn.com/723ea9a8-38ee-40d8-8046-ce8f3d855d09/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "saddle-up",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "\"Saddle Up\"",
+    "photographer": "Dillon James",
+    "image": "https://ucarecdn.com/2b0da7e4-9ede-4e71-996a-fb4e3aa517f4/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "blur",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "\"Blur\"",
+    "photographer": "Dillon James",
+    "image": "https://ucarecdn.com/ef5db73c-fd1b-4f6e-b8ea-adfcba3afd7c/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "a-cowboys-prayer",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "\"A Cowboy's Prayer\"",
+    "photographer": "Dillon James",
+    "image": "https://ucarecdn.com/61242512-043b-4974-ac40-a77420c41448/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "dust-daydreams",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "\"Dust & Daydreams\"",
+    "photographer": "Dillon James",
+    "image": "https://ucarecdn.com/471f14bd-092a-49ea-9f57-9b8236a65227/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "colour-of-time",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Colour of time",
+    "photographer": "Fabian Matter",
+    "image": "https://ucarecdn.com/0e2e1f2e-f46b-4ffb-a4b2-2e7b597349be/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "loneliness-or-freedom",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Loneliness or Freedom?",
+    "photographer": "Fabian Matter",
+    "image": "https://ucarecdn.com/adf4303a-dc73-4357-9587-6b167273b1cc/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "poems-of-a-loner",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Poems of a loner",
+    "photographer": "Fabian Matter",
+    "image": "https://ucarecdn.com/ab0292b6-4c36-4e23-b88a-850aaa455780/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "camino-al-mar",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Camino al Mar",
+    "photographer": "Chris Hamlet",
+    "image": "https://ucarecdn.com/f1da834d-da1c-4e4c-9ab9-7b9187b558ad/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "still-in-motion",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Still in Motion",
+    "photographer": "Chris Hamlet",
+    "image": "https://ucarecdn.com/d30d428e-62c2-48c3-a64a-daaf2e02fc6f/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "leap-of-faith",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Leap of Faith",
+    "photographer": "Ted Grambeau",
+    "image": "https://ucarecdn.com/3ad2bb8c-dfed-40dc-93e7-69a2ab3f3bc5/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "in-search",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "In Search",
+    "photographer": "Ted Grambeau",
+    "image": "https://ucarecdn.com/50255c97-9f8a-403e-b1aa-d154ea38d409/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "revival-2025",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Revival 2025",
+    "photographer": "Andy Boldry",
+    "image": "https://ucarecdn.com/3d2c91f5-acf4-4125-a3ca-ec2d088376c5/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "weight",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Weight",
+    "photographer": "Erik Ulvdell",
+    "image": "https://ucarecdn.com/185951a5-7515-44b2-89ff-9cbd8e428076/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "golden-hour-watch",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Golden Hour Watch",
+    "photographer": "Jeron Silva",
+    "image": "https://ucarecdn.com/f514af08-3411-4f6a-8c68-7a1cee8d8548/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "lovers-beach",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Lover's Beach",
+    "photographer": "Lindsey Casale",
+    "image": "https://ucarecdn.com/cd65d5b6-0575-4461-b2c6-a2a81cef8567/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "last-light-at-anchor",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Last Light at Anchor",
+    "photographer": "Jeron Silva",
+    "image": "https://ucarecdn.com/55db5de1-a467-4037-bab2-4c3e825533d6/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "descent",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Descent",
+    "photographer": "Jeron Silva",
+    "image": "https://ucarecdn.com/d7af1dd3-1f1c-48ac-be21-765fc3e2ea85/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "molokai-sea-cliffs",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Moloka'i Sea Cliffs",
+    "photographer": "Jeron Silva",
+    "image": "https://ucarecdn.com/abb1f6f5-e301-41f4-bc90-79e0ea71f81a/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "chocolate-sea",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Chocolate Sea",
+    "photographer": "Cyril Dallest",
+    "image": "https://ucarecdn.com/c47f94b2-5e28-4e01-a336-0825ef8df67e/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "two-worlds",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Two Worlds",
+    "photographer": "Leta Taylor",
+    "image": "https://ucarecdn.com/250ad54e-28b2-49e7-96a2-a43c34c7d52c/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "you-cant-park-there",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "you can't park there.",
+    "photographer": "Dino Jagger III",
+    "image": "https://ucarecdn.com/0b16be47-b9e1-4f35-816f-3c314f743e93/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "california-coast",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "California coast",
+    "photographer": "Leta Taylor",
+    "image": "https://ucarecdn.com/82498ff3-9325-4b43-bd3e-5d3144f6b252/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "palm-springs",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Palm Springs",
+    "photographer": "Leta Taylor",
+    "image": "https://ucarecdn.com/64ca4a72-e6ab-4304-a628-ee9ec321b1d4/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "a-second-of-silence----third-round",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "A Second of Silence \u2014 Third Round",
+    "photographer": "robin Degryse",
+    "image": "https://ucarecdn.com/0a442f30-ecbd-4eaf-b9e3-b2305e4c67ad/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "pink-umbrellas",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "PINK UMBRELLAS",
+    "photographer": "Gabriella Zuppetta",
+    "image": "https://ucarecdn.com/6e4d4dc9-81df-4295-9b17-6fc4c24c651b/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "ciao-bella",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "CIAO BELLA",
+    "photographer": "Gabriella Zuppetta",
+    "image": "https://ucarecdn.com/2c801e2d-3c8b-4023-92f8-7b9d177e3cf2/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "mineral-ocean",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Mineral Ocean",
+    "photographer": "David Marvier",
+    "image": "https://ucarecdn.com/56d63d59-df31-481c-a803-f77b23739b2a/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "sandraiders",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Sandraiders",
+    "photographer": "David Marvier",
+    "image": "https://ucarecdn.com/3ca77c23-6ae1-4033-80cc-d09594be8865/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "la-barchetta",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "LA BARCHETTA",
+    "photographer": "Gabriella Zuppetta",
+    "image": "https://ucarecdn.com/09cadc3c-373f-4906-8fa5-9a10b71fa71f/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "tennis-lines",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "TENNIS LINES",
+    "photographer": "Gabriella Zuppetta",
+    "image": "https://ucarecdn.com/411c79ba-2d77-4efb-bc91-68dcd54aadfc/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "beach-patrol",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Beach Patrol",
+    "photographer": "Andrew Gunter",
+    "image": "https://ucarecdn.com/7854b753-0072-44b5-9d36-cf50d8ba67c4/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-tarp-on-the-porsche",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "The tarp on the Porsche",
+    "photographer": "Lo\u00efc Chietera",
+    "image": "https://ucarecdn.com/646bf35c-6b64-4bb4-b5a3-0804d0fe5106/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "monterosso",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Monterosso",
+    "photographer": "FAHAD SULTAN",
+    "image": "https://ucarecdn.com/3156e2bf-4104-442f-bc07-437f9d476dff/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "quiet-transit",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Quiet Transit",
+    "photographer": "Jeron Silva",
+    "image": "https://ucarecdn.com/f2180978-8f63-4716-8e13-17718c824533/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "between-sets",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Between Sets",
+    "photographer": "Jeron Silva",
+    "image": "https://ucarecdn.com/cf3eb5b5-ccff-46f0-ae44-91573902a9c2/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "ascent",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Ascent",
+    "photographer": "jason m siegel",
+    "image": "https://ucarecdn.com/e9dba5a9-64f9-4209-8a3c-b3674bbaae2e/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "geisha-on-the-go-ran-out-of-characters-in-description---but-absolutely-not-ai",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "GEISHA ON THE GO (RAN OUT OF CHARACTERS IN DESCRIPTION - BUT ABSOLUTELY NOT AI)",
+    "photographer": "jason m siegel",
+    "image": "https://ucarecdn.com/acfbf328-a5dc-430b-838c-743666ccd1dc/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "balance",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "BALANCE",
+    "photographer": "jason m siegel",
+    "image": "https://ucarecdn.com/cec82d8f-6819-43bb-9945-65db0c5e4ece/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "before-the-ride",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Before the Ride",
+    "photographer": "Erik Ulvdell",
+    "image": "https://ucarecdn.com/fa881405-75a9-43c5-bb34-baafceee1b32/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "a-car-full-of-nuns",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "A Car Full of Nuns",
+    "photographer": "Max Braun",
+    "image": "https://ucarecdn.com/f6965b39-1518-41ae-95d5-9d7813464fe9/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "heart-of-the-sequoia",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Heart of the Sequoia",
+    "photographer": "Rachel Murray",
+    "image": "https://ucarecdn.com/0d7e1a10-5283-4c62-9550-1b9b560f79df/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "in-between",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "In Between",
+    "photographer": "Erik Ulvdell",
+    "image": "https://ucarecdn.com/ebb180bb-3ca6-4c00-b28a-b6d259c02370/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "highland-mist",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Highland Mist",
+    "photographer": "Rachel Murray",
+    "image": "https://ucarecdn.com/357b8016-8a93-4cb8-8533-9804691315f6/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "linda-poppy-field",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Linda, Poppy Field",
+    "photographer": "Federico Masini",
+    "image": "https://ucarecdn.com/359a5881-b7fd-4033-a9c9-0a3dae484e6a/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "you-just-have-to-trust-the-ride-some-places-find-you",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "You just have to trust the ride. Some places find you.",
+    "photographer": "Max Braun",
+    "image": "https://ucarecdn.com/ccb09f29-83fb-48a5-abf3-b3d2e217ed88/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "get-it-done",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Get it done",
+    "photographer": "ludovic nortier",
+    "image": "https://ucarecdn.com/2f39a600-5762-43da-8215-783221ae7edd/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "saturday-night",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "saturday night",
+    "photographer": "ludovic nortier",
+    "image": "https://ucarecdn.com/3fef4361-e8c7-498d-8f9f-bb3667f6fb8f/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "young-granny",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Young granny",
+    "photographer": "ludovic nortier",
+    "image": "https://ucarecdn.com/1cf4e4c1-db9b-469a-ab61-6444ada80255/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "uluwatu",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Uluwatu",
+    "photographer": "ludovic nortier",
+    "image": "https://ucarecdn.com/6a096962-cde2-49be-96e3-4ac7d7c570c6/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "this-is-america",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "This Is America.",
+    "photographer": "Andres Zapata",
+    "image": "https://ucarecdn.com/a7dec9ad-219f-40cb-b784-513a58670d83/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "frozen-veins",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Frozen Veins",
+    "photographer": "Jeron Silva",
+    "image": "https://ucarecdn.com/047d31f5-7e26-4d79-b227-99cd5fe47a7f/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "lanes-of-tradition",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Lanes of Tradition",
+    "photographer": "Jeron Silva",
+    "image": "https://ucarecdn.com/725307e4-0015-47c2-938d-174576e3b870/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "alright",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Alright",
+    "photographer": "Julien D\u00f6rr",
+    "image": "https://ucarecdn.com/cbd608fd-0600-4d36-aa62-0dd87c5f6411/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "hill-bomb",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Hill Bomb",
+    "photographer": "Matt Miguel",
+    "image": "https://ucarecdn.com/b0b6d03a-c855-4cb7-98bb-54976eceda05/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "riomaggiore-girls",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Riomaggiore Girls",
+    "photographer": "Ryan Ong",
+    "image": "https://ucarecdn.com/c4d9d89c-a04f-4c0f-b92f-4534f2bde93b/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "last-light-cadiz",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Last Light, C\u00e1diz",
+    "photographer": "Santi Gantes",
+    "image": "https://ucarecdn.com/3d719aa6-9b81-44d2-b255-530a55703308/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "henninsvaer-stadium",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Henninsv\u00e6r Stadium",
+    "photographer": "Ryan Ong",
+    "image": "https://ucarecdn.com/8eeae425-365d-4a91-be43-fb500cbabf88/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "fuji",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Fuji",
+    "photographer": "Matt Miguel",
+    "image": "https://ucarecdn.com/555969da-ef39-40b2-869b-64a5c4173875/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "island-girls",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Island Girls",
+    "photographer": "Jorge Martinez",
+    "image": "https://ucarecdn.com/5bb091b0-c9a0-437e-996c-2eb7e8d0b093/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "emerald-waters",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Emerald waters",
+    "photographer": "Ben Dodd",
+    "image": "https://ucarecdn.com/c47e0b05-c194-40b6-a361-60be32367f51/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "tigasao",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Tigasao",
+    "photographer": "Yull Bryan Pomoy",
+    "image": "https://ucarecdn.com/0eda40d5-2d91-4b2b-b871-b080d4277a96/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "walking-the-line",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Walking the Line",
+    "photographer": "Josi Friedrich",
+    "image": "https://ucarecdn.com/0bc1d998-e90f-4c5a-b996-d6e6b2da24d8/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "visual-journey-to-amalfi",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Visual Journey to Amalfi",
+    "photographer": "Bridie Rowland",
+    "image": "https://ucarecdn.com/507ae7a0-1ac3-44cb-ae77-dca6a4a82524/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "beautifully-perched",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Beautifully Perched",
+    "photographer": "Ross Taylor",
+    "image": "https://ucarecdn.com/7d07d17a-8de6-4a87-b7ad-5b0ceb3c474c/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "slow-days-good-vibes",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Slow days, good vibes",
+    "photographer": "Andre Le",
+    "image": "https://ucarecdn.com/cc7d8a30-2858-4dee-8695-cbe45fca0c30/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "vw-bussin",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "VW Bussin",
+    "photographer": "Christophe Larue",
+    "image": "https://ucarecdn.com/528a7cd8-28be-43a1-86d8-3320de728cff/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "aqua-spell",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Aqua Spell",
+    "photographer": "Valentin Delvert",
+    "image": "https://ucarecdn.com/4d8ea568-ad01-4623-a138-7be0e8fdfcf4/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-needle",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "The Needle",
+    "photographer": "Alec Good",
+    "image": "https://ucarecdn.com/6687bd47-3eba-4a33-877d-b43371a6c834/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-first-one",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "The First One",
+    "photographer": "Alberto Chimenti Dezani",
+    "image": "https://ucarecdn.com/c679ddd5-16c9-410e-a147-4bd3c7234d03/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-desert-spine",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "The Desert Spine",
+    "photographer": "Dimitri Weber",
+    "image": "https://ucarecdn.com/6b1e271c-a2e4-43ed-8a46-559ab4d07f3a/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "ropers",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Ropers",
+    "photographer": "Kevin Bowers",
+    "image": "https://ucarecdn.com/e531e397-9cac-4e7a-90ab-4b7de8baa346/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-atlantic-skeptic",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "The Atlantic Skeptic",
+    "photographer": "Dimitri Weber",
+    "image": "https://ucarecdn.com/6f3c789b-eef3-441f-9d68-79f756b0f044/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "raw-elements",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Raw Elements",
+    "photographer": "Dimitri Weber",
+    "image": "https://ucarecdn.com/dfcf6aac-584b-4a85-aa22-6238f1b4a905/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "urbanity",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Urbanity",
+    "photographer": "Erik Ulvdell",
+    "image": "https://ucarecdn.com/8d762bf1-d4bf-4470-836f-461a648d76f2/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "wild-free",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Wild & Free",
+    "photographer": "Zeus Ramirez",
+    "image": "https://ucarecdn.com/2dee26f6-cdd3-46ab-8b85-9d00e6967685/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "turbines-faeee",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Turbines",
+    "photographer": "Kammeran Gonzalez-Keola",
+    "image": "https://ucarecdn.com/174c9807-764f-4f89-8b4a-e63e5d53d713/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "swimmers",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Swimmers",
+    "photographer": "Olga Shatokha",
+    "image": "https://ucarecdn.com/ff0156b4-5dab-4bc5-a70b-f9d087fd4fda/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "airborne",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Airborne",
+    "photographer": "Luke Johnson",
+    "image": "https://ucarecdn.com/72b018d4-e2fe-4d14-8b64-27616cc0821f/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "crisp-contemplation",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Crisp Contemplation",
+    "photographer": "Jon Sutter",
+    "image": "https://ucarecdn.com/c0a50cd9-f360-410e-9541-a1f4b62524e6/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "hook-shot",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Hook shot",
+    "photographer": "Tracy Bonthala",
+    "image": "https://ucarecdn.com/5db61e6d-c5b4-463c-ae58-51e6edbb114e/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "ufo-on-ice",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "UFO on ICE",
+    "photographer": "Alberto Chimenti Dezani",
+    "image": "https://ucarecdn.com/98e74fc1-bb94-497a-9048-127528b07aa1/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "duck-dive-dots",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Duck Dive Dots",
+    "photographer": "Tracy Bonthala-Siegel",
+    "image": "https://ucarecdn.com/25202639-d66c-45c3-bf37-a9d7311e61ca/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "man-watching-man-watching-man",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Man watching Man watching man",
+    "photographer": "Austin Denny",
+    "image": "https://ucarecdn.com/1481aa2a-dcda-4c36-9016-d3e4dbaf81b9/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "into-the-loop",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Into the Loop",
+    "photographer": "Alberto Chimenti Dezani",
+    "image": "https://ucarecdn.com/50588c40-5fea-4af9-903b-152b04477ac4/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "parked-between-seasons",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Parked Between Seasons",
+    "photographer": "Ben Dodd",
+    "image": "https://ucarecdn.com/ad51c623-1af2-4f98-9b7b-595156465fb6/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "splash",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Splash",
+    "photographer": "Andrea Tunbridge",
+    "image": "https://ucarecdn.com/fd8bab7c-90cf-4c42-8222-304eebac5a0b/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "surfing-iceland",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "surfing iceland",
+    "photographer": "Stephen Leonardi",
+    "image": "https://ucarecdn.com/790d7a3d-166d-45e3-955e-4bd11b65cc62/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "under-the-bend-of-the-palm",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Under the Bend of the Palm",
+    "photographer": "Andrea Tunbridge",
+    "image": "https://ucarecdn.com/3625d9d7-9546-4083-a6ec-635a73503cfd/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "hald-dome",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "hald dome",
+    "photographer": "Stephen Leonardi",
+    "image": "https://ucarecdn.com/bd2f87ba-b93b-4918-9c53-fcb111876c47/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "running-a-red",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Running a Red",
+    "photographer": "Dimitri Weber",
+    "image": "https://ucarecdn.com/0c50c2de-5019-467e-9fc1-fb57f9918de9/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-waiting-game",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "The Waiting Game",
+    "photographer": "Dimitri Cornu Weber",
+    "image": "https://ucarecdn.com/e5c1e0cf-0279-4246-9649-5df1cb581da6/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "glacial-veins",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Glacial Veins",
+    "photographer": "Dimitri Cornu Weber",
+    "image": "https://ucarecdn.com/fefb5cdc-4738-4b4d-b530-662670d31974/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "fire-ice",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Fire & Ice",
+    "photographer": "Dimitri Weber",
+    "image": "https://ucarecdn.com/e3fdc6d8-0ce4-4bc9-aebf-0455faf94ac9/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-concrete-serpent",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "The Concrete Serpent",
+    "photographer": "Dimitri Weber",
+    "image": "https://ucarecdn.com/1fe47075-7c22-4d92-8a32-6d78c2a6772d/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "dajajngel",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Dajajngel",
+    "photographer": "ANJAR Nassereddine",
+    "image": "https://ucarecdn.com/feab8f91-918a-4301-9881-1103b18c668e/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "mixed-feelings",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Mixed feelings",
+    "photographer": "ANJAR Nassereddine",
+    "image": "https://ucarecdn.com/3193f8ed-35f3-4b41-a0db-699c269489e0/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "sea-sick",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Sea Sick",
+    "photographer": "Ross Taylor",
+    "image": "https://ucarecdn.com/c1614e0c-b962-4f2c-b7f4-4745031254c7/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "moroccan-frida-kahlo",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Moroccan Frida Kahlo",
+    "photographer": "ANJAR Nassereddine",
+    "image": "https://ucarecdn.com/6b0583b0-f845-4350-a914-32310ec8b12f/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "antarctic-currents",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Antarctic Currents",
+    "photographer": "Chelsea Lauridsen",
+    "image": "https://ucarecdn.com/36c8bd35-2084-494d-8931-6e0cf7ffb99a/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "flying-through-the-frame",
+    "category": "waves",
+    "categoryLabel": "Waves",
+    "finalist": false,
+    "title": "Flying Through The Frame",
+    "photographer": "Ross Taylor",
+    "image": "https://ucarecdn.com/5a9f2b8f-00a4-4a90-8f50-37f3c73caf69/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "on-thin-ice",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "On Thin Ice",
+    "photographer": "Billy Hawkins",
+    "image": "https://ucarecdn.com/6bab0679-390c-4cbb-a033-bd5e47433b3d/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "cadillac-in-the-shadows",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Cadillac in the Shadows",
+    "photographer": "Valentin Delvert",
+    "image": "https://ucarecdn.com/3925497f-71d4-45ca-b1ef-7315794c3dea/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "birds-of-the-same-feather",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Birds of the Same Feather",
+    "photographer": "Vijay Sankar Anil",
+    "image": "https://ucarecdn.com/be4b50aa-3e18-4e56-94eb-b49a8939f7a3/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "chasing-the-end-of-the-world",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Chasing the End of the World",
+    "photographer": "Chelsea Lauridsen",
+    "image": "https://ucarecdn.com/1ca6bda1-12b1-44cc-a6ad-cfae750bb1cc/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "concrete-wave",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Concrete Wave",
+    "photographer": "Erik Ulvdell",
+    "image": "https://ucarecdn.com/d5f931fa-ba6c-464a-bb89-7431f1e9654d/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "spring-buddies",
+    "category": "adventure",
+    "categoryLabel": "Adventure",
+    "finalist": false,
+    "title": "Spring buddies",
+    "photographer": "andrea astarita",
+    "image": "https://ucarecdn.com/9dd395c1-24bc-4b97-b09c-40cf263e66b1/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "drive-through",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "Drive through",
+    "photographer": "Connor Listen",
+    "image": "https://ucarecdn.com/6a17a326-2392-4371-a504-e4504e541db4/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "dunes",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Dunes",
+    "photographer": "Alexis Peterson",
+    "image": "https://ucarecdn.com/fb6d5509-0219-48e5-8d16-a96f7c62b796/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "sunset-fishing",
+    "category": "leisure",
+    "categoryLabel": "Leisure",
+    "finalist": false,
+    "title": "Sunset Fishing",
+    "photographer": "Max Schlegel",
+    "image": "https://ucarecdn.com/1bc1aafc-df0e-4ad6-93d0-a01653e262d4/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "the-quarry",
+    "category": "speed",
+    "categoryLabel": "Speed",
+    "finalist": false,
+    "title": "The quarry",
+    "photographer": "andrea astarita",
+    "image": "https://ucarecdn.com/bb761fc0-d926-4e2b-a4fa-b5bfeeb0e559/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "berry",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Berry",
+    "photographer": "andrea astarita",
+    "image": "https://ucarecdn.com/ddcee916-64f4-42f1-aa5c-ccc7775da5af/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "fire-horse",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Fire Horse",
+    "photographer": "Alexis Peterson",
+    "image": "https://ucarecdn.com/20499d3e-3624-456c-8898-7a9f2ee1006f/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "gates",
+    "category": "wildcard",
+    "categoryLabel": "Wildcard",
+    "finalist": false,
+    "title": "Gates",
+    "photographer": "MICHELLE CARMONA",
+    "image": "https://ucarecdn.com/d79bc24d-f7c7-400e-a4f9-1c144b3c13b6/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  },
+  {
+    "slug": "catch-of-the-day",
+    "category": "people",
+    "categoryLabel": "People",
+    "finalist": false,
+    "title": "Catch of the Day",
+    "photographer": "Michael Rupp",
+    "image": "https://ucarecdn.com/a7836c90-39a0-4d13-88c0-9f1d67fe3000/-/preview/-/format/auto/-/quality/smart/-/preview/600x600/"
+  }
+]
